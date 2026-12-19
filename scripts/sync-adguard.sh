@@ -29,7 +29,7 @@ get() {
 }
 get SHA256SUMS
 sort "$dir/SHA256SUMS" > "$dir/expected"
-if [[ "$1" != --verify-download ]] && sha256sum "${files[@]}" | sort | cmp -s - "$dir/expected"; then
+if [[ "$1" != --verify-download ]] && cmp -s SHA256SUMS "$dir/SHA256SUMS" && sha256sum "${files[@]}" | sort | cmp -s - "$dir/expected"; then
   echo "All eight paths match $revision"
   exit 0
 fi
@@ -44,7 +44,7 @@ if [[ "$1" == --check ]]; then echo "New filters available"; exit 3; fi
 repo="$(git rev-parse --absolute-git-dir)"
 export GIT_INDEX_FILE="$dir/index"
 git read-tree "$parent"
-git -C "$dir" --git-dir="$repo" --work-tree="$dir" add -- "${files[@]}"
+git -C "$dir" --git-dir="$repo" --work-tree="$dir" add -- "${files[@]}" SHA256SUMS
 tree="$(git write-tree)"
 unset GIT_INDEX_FILE
 [[ "$(git rev-parse HEAD)" == "$parent" && -z "$(git status --porcelain)" ]] || exit 1

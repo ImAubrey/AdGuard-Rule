@@ -39,7 +39,8 @@ jobs:
           for file in "${files[@]}"; do
             install -m 0644 "source/adguard/$file" "$file"
           done
-          git add -- "${files[@]}"
+          install -m 0644 source/adguard/SHA256SUMS SHA256SUMS
+          git add -- "${files[@]}" SHA256SUMS
           if git diff --cached --quiet; then
             echo "All filters are current"
             exit 0

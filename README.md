@@ -1,6 +1,6 @@
 # AdGuard 过滤器订阅镜像
 
-原始订阅地址保持不变。域名规则和 AdGuard 过滤器由 [ImAubrey/v2ray-rules-dat](https://github.com/ImAubrey/v2ray-rules-dat) 一起生成。外部同步任务每四小时检查同一份快照的八个文件，通过 SHA-256 校验后同步到 `main`。源站未更新、校验失败时继续使用原版本。
+原始订阅地址保持不变。域名规则和 AdGuard 过滤器由 [ImAubrey/v2ray-rules-dat](https://github.com/ImAubrey/v2ray-rules-dat) 一起生成。主仓外置库发布成功后，独立同步任务核对八个文件的 SHA-256，随后将完整快照与 [SHA256SUMS](SHA256SUMS) 一起推送到本仓 `main`。源站未更新、校验失败时继续使用原版本。
 
 | 订阅 | 用途 |
 | --- | --- |
@@ -20,12 +20,13 @@
 
 ## 镜像维护
 
-当前由独立的定时任务执行同步。仓库内的 Actions 入口仅作备用，运行需要仓库允许 Actions。
-在本仓库的干净 `main` 检出目录中使用已有 Git 身份执行以下命令。检查模式不会发布文件。
+自动同步由[主仓工作流](https://github.com/ImAubrey/v2ray-rules-dat/actions/workflows/block-list.yml)负责，独立于本仓 Actions 和本地定时器。需要重试时，在该工作流的 `master` 分支手动运行并勾选 `mirror_only`。这只同步已发布的快照，不重建规则。
+
+在本仓根目录可用 `sha256sum -c SHA256SUMS` 验证全部订阅。备用脚本支持在干净的 `main` 检出目录中复查源站与镜像差异。
 
 ```bash
 bash scripts/sync-adguard.sh --check
 bash scripts/sync-adguard.sh --verify-download
 ```
 
-维护者可使用 `--publish` 同步。脚本固定读取域名主仓已发布的 `block-list` 提交，仅写入经过校验的八个订阅文件，拒绝覆盖本地改动或未推送的提交。若切换到其他同步方式，请先停止旧的定时任务。
+紧急情况下维护者可用已有 Git 身份执行 `--publish`。它只会快进发布八个校验过的文件和对应清单，拒绝覆盖未提交改动或未推送的提交。
