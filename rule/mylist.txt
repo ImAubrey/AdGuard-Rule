@@ -31,6 +31,9 @@
 @@||js.intercomcdn.com^$important
 @@||ip2location.com^$important
 
+! Sider AI
+@@||sider.ai^
+
 #图床
 @@||pic.imgdb.cn
 
