@@ -1497,6 +1497,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /awstats.js
 /awstats_misc_tracker
 /axad/?lpkey=$doc
+/ayAnalytics.js
 /azion-pulse.js
 /aztracker.js
 /azzas-tracker-web@
@@ -12559,6 +12560,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||ludashisafe.com^$all
 ||lugansk-info.ru^$third-party
 ||luhxepremiumbags.com^$all
+||luigisbox.tech^$third-party
 ||luiosmardc.ink^$all
 ||luluvdo.com/js/jdadbl.js
 ||lumatag.co.uk^$third-party
