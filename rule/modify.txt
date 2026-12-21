@@ -7687,6 +7687,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||bmu-whatsapp.com^$doc
 ||bmv-whatsapp.com^$doc
 ||bmw-whatsapp.com^$doc
+||bmwblog.com/1MvdRufwopDv.js
 ||bmx-whatsapp.com^$doc
 ||bmy-whatsapp.com^$doc
 ||bmz-whatsapp.com^$doc
@@ -9428,6 +9429,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||douyucdn.cn/fish3/1.gif
 ||download-campaign.com^$doc
 ||download-wetransfer-*.vercel.app^$doc
+||download.amd.com/js/analytics/analyticscore-min.js
 ||dp.alma.iltalehti.fi/v1/cookie
 ||dp.ru/counter.gif?
 ||dpbolvw.net^$third-party
