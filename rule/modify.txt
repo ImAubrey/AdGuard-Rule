@@ -4796,6 +4796,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||dd.wizzair.com.first-party-js.datadome.co^$domain=wizzair.com
 @@||ddbm2.paypal.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=id.venmo.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||delivery.satr.jp^$script,domain=mieru-ca.com
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||deteql.net/recommend/provision?$xmlhttprequest,domain=t-fashion.jp
@@ -5537,6 +5538,7 @@ budport.com.ua##body > div[style^="position:fixed;"][style*="z-index"][style*="b
 bycard.by,goodfon.ru,old-games.ru,satsis.info,swordmaster.org##.adb
 byzoo.org,videobug.net##div[style^="position: absolute; width: 300px;"]
 casabasics.es##+js(rmnt, script, String.fromCharCode)
+cbssports.com##+js(rmnt, script, loadAdmiralScript)
 cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral, noopFunc)
 ceesty.com,clkme.me,clkmein.com,cllkme.com,corneey.com,destyy.com,festyy.com,gestyy.com,jigbig.tk,newsfortrump.ga,sh.st,shorte.st,skiip.me,skipp.io,viid.me,wiid.me##.information-container
 chahid4u.tk###unblocker
@@ -10655,7 +10657,6 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||github.com/_private/browser/stats
 ||github.com/linarweloper/Blumfarmbot^$doc
 ||github.dev/diagnostic?
-||github.io/*/before.js
 ||github.io/*/fullscreen.js
 ||github.io/*/js/esc.js
 ||github.io/*/js/flscn.js
