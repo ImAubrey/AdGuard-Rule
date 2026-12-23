@@ -2357,6 +2357,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /gtm4wp-$script
 /gtmDataLayer.js
 /gtmTracking.js
+/gtmetrics/*
 /gv-analytics/riveted.js
 /h.gif?
 /hawk.js
@@ -5527,7 +5528,7 @@ biggestplayer.me##.soret
 bigpuzzle.ru##td[valign="top"][width="200px"][height="600"] > div[style]
 bigpuzzle.ru##td[valign="top"][width="240px"][height="600"]
 billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport.com,rollingstone.com,weather.com##+js(acs, setTimeout, succeedscene.com)
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 bitdefender.com##body[style="opacity: 0;"]:style(opacity: 1 !important;)
 blackdesert-info.ru##div[class][style*="z-index"][style*="999999;"][style*="background"][style*="rgb"]
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
@@ -6949,6 +6950,8 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||app.posthog.com/static/recorder-v2.js
 ||app.qualified.com/*/sentry/
 ||app.qualified.com/*/visitor_events
+||app.refericon.pl/api/campaigns/*/event
+||app.refericon.pl/api/campaigns/*/visit
 ||app.revenuehero.io/logs/ingest
 ||app.smartemailing.cz/js/tracking/tracker.js
 ||app.suckmongif.com^$all
@@ -7102,6 +7105,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||assets.engoo-static.com/tracking.js
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
@@ -9190,6 +9194,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||delidatax.net^$third-party
 ||deliver-departure.com^$doc
 ||deliveroo.com^*/events
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivery.satr.jp/event/
 ||deliveryrank.com/drapp070eb2deb1932e2101e6.js
 ||delivra.com/tracking/$third-party
@@ -15086,7 +15091,6 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||reevoo.com/track_url/
 ||referer.org^$third-party
 ||referforex.com^$third-party
-||refericon.pl^$third-party
 ||referralrock.com^$third-party
 ||referrer.disqus.com^$domain=autobild.de
 ||refersion.com^$third-party
@@ -18118,6 +18122,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||webanalytic.info^$third-party
 ||webant-whatsapp.com^$doc
 ||webape-whatsapp.com^$doc
+||webapi.tresorit.com/v1/weblogformdata/
 ||webapp.ghost.io^$all
 ||webarc-whatsapp.com^$doc
 ||webarm-whatsapp.com^$doc
