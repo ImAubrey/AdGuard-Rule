@@ -1333,6 +1333,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -4837,6 +4838,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||ensighten.com^*/code/$script
 @@||ensighten.com^*/scode/$script,domain=norton.com
 @@||ensighten.com^*/serverComponent.php?$script
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 @@||epstore.com/file_includes.php?path=*/pageview.js$script,~third-party
 @@||etsy.com/api/v3/ajax/bespoke/*log_performance_metrics=$~third-party
 @@||ev.tpocdm.com^$xmlhttprequest,domain=wowma.jp
@@ -5147,6 +5149,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||paypal.com/xoplatform/logger/api/logger$domain=play.leagueofkingdoms.com
 @@||paypalobjects.com/*/pageView.js$script,domain=paypal.com
 @@||paypalobjects.com/web/*/gAnalytics.js$script,domain=paypal.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$~third-party
 @@||pcoptimizedsettings.com/wp-content/uploads/breeze/google/gtag.js$~third-party
 @@||peimg.fr/js/ads.js$script,domain=pubeco.fr
@@ -9030,6 +9033,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||d2nq0f8d9ofdwv.cloudfront.net/track.js
 ||d2r3dgsh5nr4kg.cloudfront.net/installer/$all
 ||d31bfnnwekbny6.cloudfront.net/customers/
+||d33f51dyacx7bd.cloudfront.net^$all
 ||d3hb14vkzrxvla.cloudfront.net/health-check
 ||d3mapax0c3izpi.cloudfront.net/lib/ajax/events.js
 ||d3nn82uaxijpm6.cloudfront.net/8f96b1247cf4359f8fec.js
@@ -9143,6 +9147,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||dc-tag.jp^$third-party
 ||dc.tensgpt.com^$all
 ||dcard.tw/v1/events
+||dcbbwymp1bhlf.cloudfront.net^$all
 ||dcdn.lt/g.js
 ||dcf.espn.com/privacy/
 ||dcmn.com^$third-party
@@ -12470,6 +12475,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||logmatic.io^$third-party
 ||lognormal.net^$third-party
 ||logofa.st/js/script.js
+||logr-in.com^$third-party
 ||logr-ingest.com^$third-party
 ||logrocket.com^$third-party
 ||logrocket.io^$third-party
@@ -16371,6 +16377,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||static.rebelboost.com/tracking/
 ||static.republika.co.id/js/tracker.js
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||static.ws.126.net/utf8/3g/util/antanalysis.min.js$domain=163.com
 ||staticasset.amarujala.com/handler/recomUserEvent.js
 ||staticfile.net^$all
