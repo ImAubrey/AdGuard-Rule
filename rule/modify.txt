@@ -4789,6 +4789,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
 @@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
@@ -13676,6 +13677,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||nnm-club.ws/forum/docs/requests.js
 ||nnmtools.com^$third-party
 ||nnraytheon.com^$all
+||noamaddons.st^$all
 ||noble-whatsapp.com^$doc
 ||noblocktape.com/stat/
 ||nodeapi-whatsapp.com^$doc
@@ -14396,6 +14398,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||pitarina.net^$doc
 ||piwik.pro^$third-party,domain=~clearcode.cc|~clearcode.pl|~piwikpro.de
 ||pix.speedbit.com^$third-party
+||pix11.com/CvbtpUrj/init.js
 ||pixad.com.tr^$third-party
 ||pixanalytics.com^$third-party
 ||pixel.ad^$third-party

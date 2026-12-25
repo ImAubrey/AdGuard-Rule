@@ -9767,7 +9767,6 @@
 0.0.0.0 gewerbeverein-auggen.de
 0.0.0.0 gewinnspiel-sachsenhausen.de
 0.0.0.0 gezgininpusulasi.com
-0.0.0.0 gezinti.com
 0.0.0.0 gfcuxnaek.ru
 0.0.0.0 gfjhfg.com
 0.0.0.0 gfkuwflbhsjdabnu4nfukerfqwlfwr4rw.ringbalor.com
@@ -11646,7 +11645,6 @@
 0.0.0.0 investcontract.com
 0.0.0.0 investormanage.net
 0.0.0.0 invisplast.ru
-0.0.0.0 invite.gezinti.com
 0.0.0.0 invited.blueconferencefield.com
 0.0.0.0 invitefashion.com
 0.0.0.0 invoice-template.org
@@ -24549,7 +24547,6 @@
 0.0.0.0 www.getmyfreegiftcard.com
 0.0.0.0 www.getnexuscard.com
 0.0.0.0 www.getspecialgifts.com
-0.0.0.0 www.gezinti.com
 0.0.0.0 www.ggdark.net
 0.0.0.0 www.giadungnguyennhat.com
 0.0.0.0 www.gianlucaboezio.it
