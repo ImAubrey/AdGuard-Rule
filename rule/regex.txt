@@ -537,7 +537,6 @@
 |ggx02.miguvideo.com^
 |ggx03.miguvideo.com^
 |ggx10.miguvideo.com^
-|gif.7mmtv.sx^
 |goblin.hupu.com^
 |gorgon.youdao.com^
 |gpm.samsungqbe.com^

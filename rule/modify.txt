@@ -2485,6 +2485,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /index/index/*Trade/tradelist^$doc
 /indextools.js
 /ingest/array/*/config.js
+/ingest/e/*$~third-party,xmlhttprequest
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
@@ -3533,7 +3534,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /smartTag.bundle.js
 /smartlink/?a=$doc
 /smartpixel-1.js
-/smartpixel.$domain=~smartpixel.com|~smartpixel.tv
+/smartpixel.$domain=~smartpixel.com|~smartpixel.com.do|~smartpixel.tv
 /smarttag/smarttag-
 /smetric\./
 /smetrics.*/b/ss/*
@@ -4176,6 +4177,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-with-attribution.js
@@ -4403,7 +4405,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
-://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://e.*.top/video/?c=$doc
 ://e.*/open?$image
@@ -4787,9 +4788,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||datadome.secure-hotel-booking.com.first-party-js.datadome.co^$script,domain=secure-hotel-booking.com
 @@||dbz-fantasy.com/ads.css
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
-@@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
-@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
@@ -6108,6 +6107,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||a.streamed.pk/js/script.js
 ||a.tlineat.jp^$doc
 ||a.wishabi.com/track.gif?
+||a.www.walmart.com/analytics
 ||a013.com^$third-party
 ||a1475.com^$all
 ||a1tai7.jp^$doc
@@ -6464,6 +6464,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||airserve.net^$third-party
 ||airtable.com/internal/
 ||airtel.in/analytics/pixel?
+||airwallex.com/airtracker/
 ||aisi-i4.com^$all
 ||aisi-zhi.com.cn^$all
 ||aisi.nx.cn^$all
@@ -6806,6 +6807,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||api.blink.net/a/
 ||api.bluecore.app/api/track/
 ||api.bookvillage.app/analytics/track
+||api.browser.lol/*/client/logs
 ||api.bus-location.1507t.xyz/3.0/ping
 ||api.channel.io/*/events
 ||api.collarity.com/cws/*http
@@ -6857,11 +6859,13 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||api.rtl.nl/monitoring/
 ||api.samsungfind.com/log-collector
 ||api.sardine.ai/assets/loader.min.js$third-party
+||api.sdk.letscooee.com/v1/event/track-page-unload
 ||api.sided.co/embed/registerDebateEvent
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
 ||api.streamelements.com/science/
 ||api.tacotax.fr/v2/amplitude_trackers
+||api.tagembed.com/embed/log-uri
 ||api.takealot.com^$ping
 ||api.tally.so/forms/*/events
 ||api.tblcontent.com*/log/
@@ -9703,6 +9707,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||embed.reddit.com/svc/shreddit
 ||embeddedanalytics.com^$third-party
 ||embedme.top/embed/extra
+||embedo.cc/api/beacon
 ||emediatrack.com^$third-party
 ||emetriq.de^$domain=spiegel.de
 ||emetriq.de^$third-party
@@ -9942,6 +9947,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||ezoic.net/ezqlog?
 ||ezoicanalytics.com/analytics.js
 ||ezpay-service.com^$doc
+||ezremove.ai/common/js/ga.js
 ||ezytrack.com^$third-party
 ||f-counter.jp^$third-party
 ||f-counter.net^$third-party
@@ -11547,6 +11553,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||insight-x.tech/trackerlog-publisher-service/tracker-logs
 ||insight.mintel.com^$third-party
 ||insight.rapid7.com^$third-party
+||insightech.com^$third-party
 ||insightera.com^$third-party
 ||insightgrit.com^$third-party
 ||insitemetrics.com^$third-party
@@ -11917,6 +11924,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||kasemato.net/wp-content/themes/kasemato/assets/frame-stats.js
 ||kaspersky-labs.com/cld_track?
 ||kaspersky.com/assets/logSender.
+||kastropolites.com^$all
 ||kaufland.de/uts/events/
 ||kavijaseuranta.fi^$third-party
 ||kaxsdc.com^$third-party
@@ -17241,6 +17249,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||trackeame.com^$third-party
 ||trackedlink.net^$third-party
 ||trackedweb.net^$third-party
+||tracker-ec-force.com^$third-party
 ||tracker.netklix.com^$script
 ||tracker.stats.in.th^$third-party
 ||trackerredirect.online^$all
@@ -17856,6 +17865,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||viewer-howdy.com^$doc
 ||viglink.com/api/ping$third-party
 ||vihtori-analytics.fi^$third-party
+||villagernewsmod.net^$doc
 ||villasmbuva.co.mz^$all
 ||vilynx.com^$third-party
 ||vimeo.com/ablincoln/
