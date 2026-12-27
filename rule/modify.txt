@@ -187,7 +187,6 @@
 ##div.card > div#cbRow.checkbox-row[onclick="startVerify()"]
 ##div.grid[aria-hidden="true"]:not([id]):not([style]) + main:not([class]):not([id]):not([style]) ~ div[style="position: fixed; inset: 0px; z-index: 2147483647;"]:not([class]):not([id])
 ##div[style*="box-shadow: rgb(136, 136, 136) 0px 0px 12px; color: "]
-##div[style="text-align:center;"]:has(> a[href="#"][onclick^="var t=document.getElementById('installCode');"], > a[href="#"][onclick^="var t=document.getElementById('crackCode');"])
 ##html > #__cf_challenge_host__
 ##html > #bw-cf-root
 ##html > #bw-rc-host
@@ -329,6 +328,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .cmail20.com/t/$image
 .co.in/01/?cid=$doc
 .co.in/a0x1/?cid=$doc
+.co.in/redirect/?lpname=$doc
 .co/?mlk=$doc
 .com-id*.com^
 .com-id*.info^
@@ -1029,8 +1029,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /^https?:\/\/[a-z]{7,}\.com\/go\/[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}\b/$doc,match-case,to=com
 /^https?:\/\/[a-z]{7}\.[a-z]{8,11}\.com\/products\/(?:[0-9a-z]+-)*(?:%[%0-9A-F]{8,}-)+(?:[0-9a-z]+-)*(?:[%0-9A-F]{8,}-)*[-%0-9A-Fa-z]+\/?$/$doc,match-case,ipaddress=/^23\.2\d{2}\.\d{2}\.\d{2}$/
 /^https?:\/\/amazo[a-z]{2}\d\.com\//$doc,to=com|~amazon.com
-/^https?:\/\/cdn\.discordapp\.com\/[^?]*\.(?:jar|mrpack|litemod|mcpack|mcaddon)(?:\?|$)/$document
-/^https?:\/\/cdn\.discordapp\.com\/[^?]*\/(?:[A-Z][a-z]+SMP.zip|[A-Za-z_]+Mod.zip)(?:\?|$)/$document,match-case
+/^https?:\/\/cdn\.discordapp\.com\/[^?]*\.(?:jar|mrpack|litemod)(?:\?|$)/$document,reason="Minecraft mods sent over Discord may contain malware"
+/^https?:\/\/cdn\.discordapp\.com\/[^?]*\/(?:[A-Z][a-z]+SMP.zip|[A-Za-z_]+Mod.zip)(?:\?|$)/$document,match-case,reason="Minecraft mods sent over Discord may contain malware"
 /^https?:\/\/dienmayxanh[-a-z0-9]+\.com\//$doc,to=com|~dienmayxanh.com
 /^https?:\/\/fdts\.ebay-kleinanzeigen\.de\/[a-z0-9]{13,18}\.js\?/$script,domain=kleinanzeigen.de
 /^https?:\/\/gitcoin-[a-z]+\.com\//$all,reason="Blatant scammers who are not related to GitHub or Gitcoin whatsoever."
@@ -3275,6 +3275,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /quant.js
 /quantcast.js
 /r.gif?
+/r.rakuten.co.jp/*.gif$image
 /r.rnc?
 /r/collect?
 /radar/trace?
@@ -4029,6 +4030,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /umeng/
 /umg-analytics.min.js
 /umg-analytics/umgaal.min.js
+/ums.jejuair.net/tms-msg-api/tracking?$image
 /umt.gif?
 /unagi.amazon.
 /unbxdAnalytics.js
@@ -4306,6 +4308,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /wwwcount.cgi?
 /wxsnsdy/
 /wysistat.js
+/x.com/scribe/ibis?
 /x.gif?
 /x0k461/e6c1b/xc9
 /x_track.php?
@@ -4402,6 +4405,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
@@ -5531,7 +5535,7 @@ biggestplayer.me##.soret
 bigpuzzle.ru##td[valign="top"][width="200px"][height="600"] > div[style]
 bigpuzzle.ru##td[valign="top"][width="240px"][height="600"]
 billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport.com,rollingstone.com,weather.com##+js(acs, setTimeout, succeedscene.com)
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com,walterfootball.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 bitdefender.com##body[style="opacity: 0;"]:style(opacity: 1 !important;)
 blackdesert-info.ru##div[class][style*="z-index"][style*="999999;"][style*="background"][style*="rgb"]
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
@@ -11450,6 +11454,8 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||inboxtag.com^$third-party
 ||incapdns.net/monitor.js
 ||incentivesnetwork.net^$third-party
+||incogni.com/api/web-vitals
+||incogni.com/fpomup/
 ||incomaker.com//tracking/
 ||increasingcustomers-tag.com^$third-party
 ||ind.sh/view.php?$third-party
@@ -12104,6 +12110,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||kousenkan.com^$doc
 ||koy.jp^$doc
 ||kroger.com/clickstream/
+||kron4.com/CvbtpUrj/init.js
 ||krushmedia.com^$third-party
 ||ksds.jp^$doc
 ||ksyrium0014.com^$third-party
@@ -13445,6 +13452,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||napthepubg.mobi^$all
 ||narkive.com/ajax/TelemV2?
 ||nastydollars.com/trk/
+||nasubi-no-oniwa.com/daitai/measure.js
 ||nasza-klasa.pl^*/pp_gemius
 ||nat-whatsapp.com^$doc
 ||natero.com^$third-party
