@@ -305,6 +305,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .backblaze.com/e2t/$image
 .backcountry.com/o/$image
 .bahn.de/op/$image
+.baitoru.com/c/*.gif
 .beacon.min.js
 .benchurl.com/c/o?$image
 .bhphotovideo.com/mo/
@@ -489,6 +490,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .online/js/script6.js
 .online/js/script7.js
 .online/media/webs.mp4
+.openbank.com//r/?id=$image
 .outbound-links.file-downloads.js
 .outbound-links.tagged-events.js
 .pageview-props.js
@@ -570,6 +572,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .vzbv.de/-open2/$image
 .vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
+.webcas.net/mail/u/l?
 .webex.com/q/
 .wix.com/_api/ping/
 .xyz/*/?partner=*&pg=$script,3p
@@ -2010,6 +2013,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /elqscr.js
 /elt.gif?
 /eluminate?
+/em.lycbiz.com/trk?$image
 /email-link.adtidy.org/open/*$image
 /email-pixel?
 /email.t.*/o/*$image
@@ -2292,6 +2296,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /getstats.js.php
 /gettate/
 /ghost-stats.min.js
+/gif.mb.softbank.jp/img.gif?cid=$image
 /gigyaGAIntegration.js
 /gingeranalytics.min.js
 /github.com/notifications/beacon=$image
@@ -8125,6 +8130,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||ccrtvi.com^$third-party
 ||ccscserver.com^$third-party
 ||cctvgb.com.cn^$third-party
+||cdburnerxp.com^$doc
 ||cdn-ds.com/analytics/
 ||cdn-files.prsmedia.fr^*/xiti/
 ||cdn-js.xyz/code?
