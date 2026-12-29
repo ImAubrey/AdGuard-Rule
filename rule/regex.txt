@@ -1227,7 +1227,6 @@
 ||admarvel*.*^
 ||admaster*.*^
 ||admicro*.vcmedia.vn^
-||admob-app-id-*.firebaseio.com^
 ||admob.*^
 ||ads*-adnow.com^
 ||ads*-normal*.zijieapi.com^

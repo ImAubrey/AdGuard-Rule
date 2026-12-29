@@ -16795,6 +16795,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||tadaqyun.net^$doc
 ||tadpull.com^$third-party
 ||tag.contentanalytics.jp^$third-party
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||tag4arm.com^$third-party
 ||tagcommander.com^$third-party
@@ -17840,6 +17841,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||vib-*.com^$doc,to=com|~vib.com.vn
 ||vib-*.shop^$doc,to=shop|~vib.com.vn
 ||vid-adblocker.com^$all
+||vid.comvid.website^$all
 ||vid.media.cm/m.js
 ||vidads.gr/imp/
 ||vidazoo.com/aggregate?
