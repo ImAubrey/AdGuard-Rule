@@ -1608,6 +1608,7 @@
 ||tnc16-*.byteoversea.com^
 ||tnc16-*.hypic.com^
 ||tr.*.espmp-*fr.net^
+||tra-*.free-reels.com^
 ||trace-*.free-reels.com^
 ||trace-*.hungrypanda.co^
 ||track-*.hungrypanda.co^
