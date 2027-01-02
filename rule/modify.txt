@@ -230,6 +230,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 &event_name=page_view&
 &event_name=view_item_list&
 &ga_blocked=$image
+&gtm=*&cx=
+&gtm=*&gcd=
 &gtm=*&tag_exp=
 &hitType=pageview&
 &http_referer=$script,xmlhttprequest,domain=~biletomat.pl|~facebook.com|~jobscore.com
@@ -5702,6 +5704,9 @@ l-a-w.ru,mhelp.kz##.swal2-container
 lagrosseradio.com###warn
 ledemondujeu.com##.avertissement
 leechyscripts.com##div[class^="chp_ads_block_modal"]
+lequipe.fr#@#.ad-slot
+lequipe.fr#@#.ad-unit:not(.textads)
+lequipe.fr#@#.ad-wrapper
 lewdgames.to,warezcrack.net,freeprosoftz.com,scracked.com,cyberspc.com,crackintopc.com,crackshere.com,crackdj.com,cracktopc.com,serialsofts.com,zscracked.com,topkeygen.com,procrackerz.com,pcfullcrack.org,downloadcracker.com,piratesfile.com,activatorwin.com,crackproduct.com,crackcan.com,crackit.org,seeratpc.com,activators4windows.com,letcracks.com,latestcracked.com,fullversionforever.com,vlsoft.net,topcracked.com,goharpc.com,freecrackdownload.com,assadpc.com,crackpcsoft.net,excrack.com,mahcrack.com,get4pcs.com,mycrackfree.com,cracksdat.com,licensekeysfree.com,freecrack4u.com,getintomac.net,crackreview.com,activatorskey.com,kuyhaa.cc,cracksmat.com,crackbros.com,pcfullversion.com,game-repack.site,dodi-repacks.download,getpcsofts.net,keystool.com,rootcracks.org,newproductkey.com,greencracks.com,macfiles.org,softzspot.com,hdlicense.org,spaxmedia.net,licensedkey.co,crackedmac.com,getprocrack.net,patchcracks.com,installcracks.com,softwarance.com,hitproversion.com,cracktube.net,abbaspc.net,keygenstore.com,pcfull.net,sjcrack.com,nkcrack.com,filepuma.org,pcsoftsfull.org,licenselink.info##div[class^="code-block code-block-"]
 liga.net#@#div[id^="div-gpt-ad"]
 llifle.com###ad_blocker_found
@@ -8290,7 +8295,6 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||chase.com/apps/services/clientBeacon.html
 ||chat-search.com^$doc
 ||chat.deepseek.com/api/v0/telemetry
-||chat.deepseek.com/static/fp.min.js
 ||chat.groq.com/global_stats
 ||chat.vica.gov.sg/api/v1/unleash/proxy/client/metrics
 ||chat.voice-datings.workers.dev^$all
@@ -12359,6 +12363,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||libero.it/search/abin/ajaxtrace?
 ||libero.it^*/counter.php?
 ||liberty.schip.io/liberty-metrics/
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||libretube.$doc,to=~libretube.dev
 ||libretubeapk.com^$all,domain=~libretube.dev
@@ -14308,6 +14313,7 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||pbbl.co^$third-party
 ||pbd.yahoo.com/data/analytics
 ||pbgrd.com^$third-party
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pbstck.com^$third-party
 ||pc-agency24.de^$third-party
@@ -15460,7 +15466,6 @@ zx-pk.ru##div[style="background-color: yellow; border-width: 2px; border-style: 
 ||rv.modanisa.com^$script
 ||rybbit.com^$third-party
 ||rztrkr.com^$third-party
-||s-cdn.anthropic.com/s.js
 ||s-kiseki.jp^$doc
 ||s-microsoft.com/mscc/$~stylesheet
 ||s-space.jp^$doc
